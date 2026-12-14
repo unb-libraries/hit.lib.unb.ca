@@ -7,7 +7,7 @@ dependencies:
     - node.type.basic_page
   module:
     - path
-    - text
+    - text_with_summary
 id: node.basic_page.default
 targetEntityType: node
 bundle: basic_page

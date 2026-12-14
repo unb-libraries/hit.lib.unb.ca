@@ -16,7 +16,7 @@ dependencies:
   module:
     - media_library
     - path
-    - text
+    - text_with_summary
 id: node.person.default
 targetEntityType: node
 bundle: person
